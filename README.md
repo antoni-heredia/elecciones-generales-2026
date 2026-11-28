@@ -27,7 +27,7 @@ Promedio de 30 encuestadoras (16/11–27/11), traslado proporcional:
 
 | Partido | Voto % | Escaños |
 |---|---:|---:|
-| PP | 31.2 | 126 |
+| PP | 31.1 | 126 |
 | PSOE | 29.6 | 119 |
 | Vox | 17.5 | 62 |
 | ERC | 2.7 | 11 |
@@ -48,14 +48,14 @@ PP + Vox suman 188 (mediana de la simulación: 187; ≥176 en el 90 % de las sim
 
 | Provincia | Último escaño | Rival | Le faltan (votos) | (pp) |
 |---|---|---|---:|---:|
-| Madrid | PP | Vox | 3.150 | 0.08 |
-| Murcia | PSOE | Vox | 1.586 | 0.20 |
-| Huesca | Vox | PP | 413 | 0.34 |
-| Cáceres | PSOE | PP | 1.345 | 0.49 |
-| Valencia | Vox | Compromís: Front Valencià | 7.301 | 0.49 |
-| Barcelona | Vox | PP | 16.837 | 0.61 |
-| Tarragona | ERC | PSOE | 3.177 | 0.82 |
-| Sevilla | Adelante Andalucía | Frente Amplio | 10.067 | 0.92 |
+| Madrid | PP | Vox | 2.035 | 0.05 |
+| Murcia | PSOE | Vox | 1.435 | 0.18 |
+| Huesca | Vox | PP | 476 | 0.39 |
+| Valencia | Vox | Compromís: Front Valencià | 7.453 | 0.50 |
+| Cáceres | PSOE | PP | 1.407 | 0.51 |
+| Barcelona | Vox | PP | 17.299 | 0.63 |
+| Segovia | PP | Vox | 819 | 0.91 |
+| Sevilla | Adelante Andalucía | Frente Amplio | 10.005 | 0.92 |
 <!-- foto:fin -->
 
 Se actualiza sola tres veces al día (GitHub Actions: `.github/workflows/actualizar.yml`).
