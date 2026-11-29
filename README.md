@@ -21,9 +21,9 @@ Hermano de [elecciones-andalucia-2026](https://github.com/antoni-heredia/eleccio
 Escenarios: el promedio, cualquier encuesta concreta o porcentajes a mano.
 
 <!-- foto:inicio -->
-## Foto a 27/11/2026
+## Foto a 28/11/2026
 
-Promedio de 30 encuestadoras (16/11–27/11), traslado proporcional:
+Promedio de 30 encuestadoras (16/11–28/11), traslado proporcional:
 
 | Partido | Voto % | Escaños |
 |---|---:|---:|
@@ -42,20 +42,20 @@ Promedio de 30 encuestadoras (16/11–27/11), traslado proporcional:
 | Podemos | 1.0 | 0 |
 | Se Acabó La Fiesta | 1.9 | 0 |
 
-PP + Vox suman 188 (mediana de la simulación: 187; ≥176 en el 90 % de las simulaciones).
+PP + Vox suman 188 (mediana de la simulación: 187; ≥176 en el 89 % de las simulaciones).
 
 Últimos escaños más ajustados:
 
 | Provincia | Último escaño | Rival | Le faltan (votos) | (pp) |
 |---|---|---|---:|---:|
-| Madrid | PP | Vox | 2.035 | 0.05 |
-| Murcia | PSOE | Vox | 1.435 | 0.18 |
-| Huesca | Vox | PP | 476 | 0.39 |
-| Valencia | Vox | Compromís: Front Valencià | 7.453 | 0.50 |
-| Cáceres | PSOE | PP | 1.407 | 0.51 |
-| Barcelona | Vox | PP | 17.299 | 0.63 |
-| Segovia | PP | Vox | 819 | 0.91 |
-| Sevilla | Adelante Andalucía | Frente Amplio | 10.005 | 0.92 |
+| Madrid | PP | Vox | 1.502 | 0.04 |
+| Murcia | PSOE | Vox | 1.879 | 0.24 |
+| Huesca | Vox | PP | 505 | 0.42 |
+| Valencia | Vox | Compromís: Front Valencià | 7.310 | 0.49 |
+| Cáceres | PSOE | PP | 1.631 | 0.59 |
+| Barcelona | Vox | PP | 17.511 | 0.63 |
+| Segovia | PP | Vox | 805 | 0.89 |
+| Sevilla | Adelante Andalucía | Frente Amplio | 9.984 | 0.92 |
 <!-- foto:fin -->
 
 Se actualiza sola tres veces al día (GitHub Actions: `.github/workflows/actualizar.yml`).
