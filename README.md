@@ -21,41 +21,40 @@ Hermano de [elecciones-andalucia-2026](https://github.com/antoni-heredia/eleccio
 Escenarios: el promedio, cualquier encuesta concreta o porcentajes a mano.
 
 <!-- foto:inicio -->
-## Foto a 28/11/2026
+## Foto a 29/11/2026
 
-Promedio de 30 encuestadoras (16/11–28/11), traslado proporcional:
+Promedio de 31 encuestadoras (16/11–29/11), traslado proporcional:
 
 | Partido | Voto % | Escaños |
 |---|---:|---:|
-| PP | 31.1 | 126 |
-| PSOE | 29.6 | 119 |
-| Vox | 17.5 | 62 |
+| PP | 31.7 | 129 |
+| PSOE | 29.6 | 118 |
+| Vox | 17.2 | 60 |
 | ERC | 2.7 | 11 |
-| Frente Amplio | 5.5 | 8 |
+| Frente Amplio | 5.6 | 8 |
 | EH Bildu | 1.5 | 7 |
 | Junts | 1.2 | 4 |
-| Adelante Andalucía | 1.8 | 4 |
+| Adelante Andalucía | 1.9 | 4 |
 | Compromís: Front Valencià | 1.5 | 3 |
 | PNV | 0.8 | 3 |
 | BNG | 0.9 | 2 |
 | Coalición Canaria | 0.4 | 1 |
-| Podemos | 1.0 | 0 |
-| Se Acabó La Fiesta | 1.9 | 0 |
+| Se Acabó La Fiesta | 1.8 | 0 |
 
-PP + Vox suman 188 (mediana de la simulación: 187; ≥176 en el 89 % de las simulaciones).
+PP + Vox suman 189 (mediana de la simulación: 187; ≥176 en el 91 % de las simulaciones).
 
 Últimos escaños más ajustados:
 
 | Provincia | Último escaño | Rival | Le faltan (votos) | (pp) |
 |---|---|---|---:|---:|
-| Madrid | PP | Vox | 1.502 | 0.04 |
-| Murcia | PSOE | Vox | 1.879 | 0.24 |
-| Huesca | Vox | PP | 505 | 0.42 |
-| Valencia | Vox | Compromís: Front Valencià | 7.310 | 0.49 |
-| Cáceres | PSOE | PP | 1.631 | 0.59 |
-| Barcelona | Vox | PP | 17.511 | 0.63 |
-| Segovia | PP | Vox | 805 | 0.89 |
-| Sevilla | Adelante Andalucía | Frente Amplio | 9.984 | 0.92 |
+| Cáceres | PP | PSOE | 13 | 0.00 |
+| Valencia | PP | Vox | 197 | 0.01 |
+| Murcia | PSOE | PP | 244 | 0.03 |
+| Barcelona | Vox | PP | 4.090 | 0.15 |
+| Madrid | PP | Frente Amplio | 16.912 | 0.44 |
+| Tarragona | ERC | PSOE | 1.773 | 0.46 |
+| Huesca | PP | Vox | 566 | 0.47 |
+| Girona | Vox | PP | 2.230 | 0.66 |
 <!-- foto:fin -->
 
 Se actualiza sola tres veces al día (GitHub Actions: `.github/workflows/actualizar.yml`).
