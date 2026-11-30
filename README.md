@@ -27,13 +27,13 @@ Promedio de 31 encuestadoras (16/11–29/11), traslado proporcional:
 
 | Partido | Voto % | Escaños |
 |---|---:|---:|
-| PP | 31.7 | 129 |
-| PSOE | 29.6 | 118 |
-| Vox | 17.2 | 60 |
+| PP | 31.6 | 128 |
+| PSOE | 29.8 | 119 |
+| Vox | 17.0 | 60 |
 | ERC | 2.7 | 11 |
-| Frente Amplio | 5.6 | 8 |
+| Frente Amplio | 5.7 | 8 |
 | EH Bildu | 1.5 | 7 |
-| Junts | 1.2 | 4 |
+| Junts | 1.3 | 4 |
 | Adelante Andalucía | 1.9 | 4 |
 | Compromís: Front Valencià | 1.5 | 3 |
 | PNV | 0.8 | 3 |
@@ -41,20 +41,20 @@ Promedio de 31 encuestadoras (16/11–29/11), traslado proporcional:
 | Coalición Canaria | 0.4 | 1 |
 | Se Acabó La Fiesta | 1.8 | 0 |
 
-PP + Vox suman 189 (mediana de la simulación: 187; ≥176 en el 91 % de las simulaciones).
+PP + Vox suman 188 (mediana de la simulación: 186; ≥176 en el 89 % de las simulaciones).
 
 Últimos escaños más ajustados:
 
 | Provincia | Último escaño | Rival | Le faltan (votos) | (pp) |
 |---|---|---|---:|---:|
-| Cáceres | PP | PSOE | 13 | 0.00 |
-| Valencia | PP | Vox | 197 | 0.01 |
-| Murcia | PSOE | PP | 244 | 0.03 |
-| Barcelona | Vox | PP | 4.090 | 0.15 |
-| Madrid | PP | Frente Amplio | 16.912 | 0.44 |
-| Tarragona | ERC | PSOE | 1.773 | 0.46 |
-| Huesca | PP | Vox | 566 | 0.47 |
-| Girona | Vox | PP | 2.230 | 0.66 |
+| Barcelona | Vox | PP | 1.024 | 0.04 |
+| Valencia | PP | Vox | 2.696 | 0.18 |
+| Cáceres | PSOE | PP | 551 | 0.20 |
+| Murcia | PSOE | PP | 2.062 | 0.26 |
+| Tarragona | ERC | PSOE | 1.244 | 0.32 |
+| Madrid | PP | Frente Amplio | 13.700 | 0.36 |
+| Cádiz | Vox | PSOE | 3.631 | 0.56 |
+| Girona | Vox | PP | 1.935 | 0.57 |
 <!-- foto:fin -->
 
 Se actualiza sola tres veces al día (GitHub Actions: `.github/workflows/actualizar.yml`).
